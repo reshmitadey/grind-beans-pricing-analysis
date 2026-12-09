@@ -14,7 +14,7 @@ SQL Server (SSMS) | Power BI | DAX
 
 ## Data
 Order data for 2023 to 2025 (three yearly tables), plus customer and product tables.
-[Add source, e.g. "Practice dataset provided as part of ..."]. Total revenue in the
+Total revenue in the
 dataset is 871K across about 11K units, covering 25 products in 5 categories and 4 regions.
 
 ## Approach
