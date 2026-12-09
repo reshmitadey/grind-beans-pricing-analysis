@@ -76,6 +76,3 @@ would put little revenue at risk.
 ## Files
 - `sql/order_details_view.sql`: view used as the Power BI source
 - `images/`: dashboard screenshots
-- `sql/order_details_view.sql`: view used as the Power BI source
-- `images/`: dashboard screenshots
-- `powerbi/`: report file [include only if you uploaded it]
